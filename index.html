@@ -99,10 +99,12 @@ blockquote.long{font-size:clamp(24px,2.6vw,34px);line-height:1.16}
 .estrofa span{display:block;padding-left:1.3em;text-indent:-1.3em}
 .estrofa span:nth-child(even){padding-left:2.6em}
 .estrofa .hl{color:#fff;font-weight:600}
-.anim .estrofa span{opacity:0;transform:translateY(16px);transition:opacity .9s ease var(--d,0ms),transform 1s var(--ease) var(--d,0ms)}
-.anim .estrofa.in span{opacity:1;transform:none}
-.anim .estrofa.in .hl{animation:brilla 3s ease var(--d,0ms) both}
-@keyframes brilla{0%{text-shadow:0 0 0 rgba(207,227,255,0)}40%{text-shadow:0 0 24px rgba(207,227,255,.9)}100%{text-shadow:0 0 8px rgba(207,227,255,.22)}}
+.anim .estrofa{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform 1.2s var(--ease)}
+.anim .estrofa.in{opacity:1;transform:none}
+.anim .estrofa span{opacity:.08;transition:opacity 1s ease var(--d,0ms)}
+.anim .estrofa.in span{opacity:1}
+.anim .estrofa .hl{color:#bccde3;transition:opacity 1s ease var(--d,0ms),color 1.4s ease calc(var(--d,0ms) + 600ms)}
+.anim .estrofa.in .hl{color:#fff}
 .orig{position:relative;max-width:1240px;margin:40px auto 0}
 .orig summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid rgba(207,227,255,.45);border-radius:999px;cursor:pointer;font-weight:600;list-style:none}
 .orig summary::-webkit-details-marker{display:none}
@@ -336,7 +338,6 @@ blockquote.long{font-size:clamp(22px,5.8vw,26px)}
 @keyframes flash{0%{opacity:0}20%{opacity:.55}100%{opacity:0}}
 .b1 .sc-flor .destello{animation:flash .7s ease 1.5s}
 .sc-flor .ciclo{transform-origin:50% 50%;animation:spin 7s linear infinite}
-@keyframes brilla{0%,100%{opacity:0}50%{opacity:.7}}
 .sc-flor .brilla rect{animation:brilla 2.6s ease-in-out infinite}
 
 /* VII. Weiss */
@@ -1428,7 +1429,8 @@ $('volver').addEventListener('click',()=>{ir('inicio');setTimeout(otra,reduce?0:
 /* ---------- navegación ---------- */
 const dock=$('dock');
 for(const b of document.querySelectorAll('[data-ir]'))b.addEventListener('click',()=>ir(b.dataset.ir));
-const revisarDock=()=>{if(visor.hidden)dock.classList.toggle('ver',scrollY>innerHeight*.55)};
+let ultY=scrollY;
+const revisarDock=()=>{if(!visor.hidden)return;const y=scrollY,baja=y>ultY+4,sube=y<ultY-4;if(y<innerHeight*.55)dock.classList.remove('ver');else if(sube||y+innerHeight>=document.documentElement.scrollHeight-40)dock.classList.add('ver');else if(baja)dock.classList.remove('ver');if(baja||sube)ultY=y};
 let sr=0;addEventListener('scroll',()=>{if(!sr)sr=requestAnimationFrame(()=>{sr=0;revisarDock()})},{passive:true});
 const secObs=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const b of dock.querySelectorAll('button'))b.classList.toggle('act',b.dataset.ir===e.target.id)},{rootMargin:'-45% 0px -50% 0px'});
 for(const id of ['inicio','poema','historias','carta']){const el=$(id);if(el)secObs.observe(el)}

@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frases para el equipo</title>
+<meta name="description" content="Una frase estoica distinta cada vez, el «Si…» de Kipling, once historias y una despedida de Joshua para el equipo.">
+<meta name="theme-color" content="#0a1f3c">
+<meta property="og:title" content="Una frase para hoy">
+<meta property="og:description" content="Una frase estoica distinta cada vez, el «Si…» de Kipling, once historias y una despedida de Joshua para el equipo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23cfe3ff'/%3E%3Ccircle cx='32' cy='32' r='26' fill='%231a4f91'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23cfe3ff' stroke-width='1.5' stroke-opacity='.6'/%3E%3Cpath d='M26 22h12M26 42h12M32 22v20' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and grateful: a farewell gift between colleagues
+   IDEA a minted stoic medallion, the same token they hold in their hand with the NFC chip
+   PICTURE a large engraved coin with laurel; tapping it flips it and mints a new maxim
+   COLOUR deep navy ground, white, steel blue coin, pale ice accent; one fixed palette
+   TYPE Cinzel for the engraving, Cormorant Garamond for the maxim and poem, Inter for text
+   LAYOUT laptop: coin left ~45%, greeting and maxim right; phone: greeting, coin, maxim, buttons; then letter, poem, footer bands */
+:root{color-scheme:dark;--bg:#0a1f3c;--deep:#061428;--mid:#0e2a4f;--ink:#f4f7fb;--soft:#a8bcd6;--blue:#2c6cb8;--ice:#cfe3ff;--paper:#ffffff;--navy:#0a1f3c}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--deep);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:radial-gradient(120% 90% at 18% 12%,#16406f 0%,var(--bg) 52%,var(--deep) 100%)}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-areas:"medal hola" "medal text";column-gap:clamp(28px,6vw,96px);align-items:center}
+.hola{grid-area:hola;align-self:end;margin:0 0 14px;color:var(--ice);font-weight:500;font-size:17px}
+.medal{grid-area:medal;position:relative;display:grid;justify-items:center;padding-bottom:28px}
+.coin{all:unset;cursor:pointer;width:min(100%,440px);aspect-ratio:1;perspective:900px;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.coin:focus-visible{outline:3px solid var(--ice);outline-offset:6px}
+.coin svg{display:block;width:100%;height:100%;transform-style:preserve-3d}
+.coin.flip svg{animation:flip .72s cubic-bezier(.3,.7,.25,1)}
+@keyframes flip{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
+.shadow{position:absolute;bottom:0;width:min(70%,320px);height:26px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),rgba(0,0,0,0))}
+.text{grid-area:text;align-self:start}
+blockquote{margin:0;font:500 clamp(28px,3.3vw,44px)/1.12 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+blockquote.long{font-size:clamp(24px,2.6vw,34px);line-height:1.16}
+.who{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+#a{font-weight:600;color:var(--ice)}
+#s{color:var(--soft);font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:32px}
+.btn{font:600 16px/1 Inter,system-ui,sans-serif;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid rgba(207,227,255,.55);background:transparent;color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--ice);background:rgba(207,227,255,.08)}
+.btn:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.btn.main{background:var(--paper);color:var(--navy);border-color:var(--paper)}
+.btn.main:hover{background:var(--ice)}
+.btn:active{transform:translateY(1px)}
+#estado{color:var(--soft);font-size:14px}
+.nota{background:var(--paper);color:var(--navy)}
+.wrap2{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,6vw,96px)}
+h2{margin:0 0 20px;font:600 clamp(36px,4.4vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+.carta{max-width:62ch;font-size:17px}
+.carta p{margin:0 0 16px}
+#personal{font:italic 500 22px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--blue);margin-bottom:22px}
+.firma{margin-top:26px}
+.firma span{display:block;font:600 30px/1.1 "Cormorant Garamond",Georgia,serif;margin-top:4px}
+.poema{background:var(--mid)}
+.phead{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,6vw,96px);align-items:end}
+.phead h2{margin:0;font-size:clamp(48px,6vw,72px)}
+.phead p{margin:0;color:var(--soft);max-width:52ch}
+.phead b{color:var(--ink);font-weight:600}
+.estrofas{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,6vw,96px)}
+.estrofa{margin:0;font:500 21px/1.36 "Cormorant Garamond",Georgia,serif;color:#bccde3}
+.estrofa span{display:block;padding-left:1.3em;text-indent:-1.3em}
+.estrofa span:nth-child(even){padding-left:2.6em}
+.estrofa .hl{color:#fff;font-weight:600}
+.orig{max-width:1240px;margin:36px auto 0}
+.orig summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid rgba(207,227,255,.45);border-radius:999px;cursor:pointer;font-weight:600;list-style:none}
+.orig summary::-webkit-details-marker{display:none}
+.orig summary:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.orig[open] summary{margin-bottom:24px}
+.orig .estrofas{margin:0}
+.orig .estrofa{font-style:italic;font-size:19px}
+.saltos{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:14px}
+.saltos button{all:unset;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--soft);font-size:15px;font-weight:500;text-decoration:underline;text-decoration-color:rgba(168,188,214,.45);text-underline-offset:5px}
+.saltos button:hover{color:var(--ice)}
+.saltos button:focus-visible{outline:3px solid var(--ice);outline-offset:2px;border-radius:4px}
+.historias{background:#e8f0fa;color:var(--navy)}
+.hhead{max-width:1240px;margin:0 auto 28px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,6vw,96px);align-items:end}
+.hhead h2{margin:0}
+.hhead p{margin:0;color:#3a5375;max-width:52ch}
+.card h3{margin:0;font:600 32px/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+.tiles{max-width:1240px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.tiles li{display:flex}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:16px;row-gap:2px;align-items:start;background:#fff;color:var(--navy);border:1px solid #cddcf0;border-radius:16px;padding:16px 18px}
+.tile:hover{border-color:var(--blue);box-shadow:0 8px 20px -14px rgba(10,31,60,.45)}
+.tile:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.med{grid-row:1/4;align-self:center;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 36% 30%,#3f7fcc,#1a4f91 55%,#0b2b55);box-shadow:inset 0 0 0 3px #cfe3ff,inset 0 0 0 5px rgba(11,43,85,.55),0 6px 12px -6px rgba(6,20,40,.55);color:#eef5ff;font:700 17px/1 Cinzel,Georgia,serif;letter-spacing:.02em}
+.t-cat{font-size:13px;font-weight:600;color:var(--blue)}
+.t-nom{font:600 25px/1.08 "Cormorant Garamond",Georgia,serif}
+.t-obs{font-size:14px;line-height:1.35;color:#3a5375;margin-top:3px}
+.modal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:rgba(6,20,40,.66)}
+.modal[hidden]{display:none}
+.sheet{position:relative;width:min(100%,600px);max-height:min(88svh,780px);overflow:auto;overscroll-behavior:contain;background:#fff;color:var(--navy);border-radius:22px;padding:28px clamp(20px,4vw,36px) 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#eef4fc;color:var(--navy);font-size:24px;line-height:1;cursor:pointer}
+.x:focus-visible,.m-nav button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.m-top{display:flex;gap:16px;align-items:center;margin-bottom:14px;padding-right:44px}
+.m-top .med{width:76px;height:76px;flex:none;font-size:20px}
+#m-era{margin:0;font-size:14px;font-weight:600;color:var(--blue)}
+#m-nom{margin:2px 0 0;font:600 clamp(30px,5vw,36px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em}
+#m-obs{margin:0 0 10px;font-weight:600}
+#m-txt{margin:0;font-size:17px;color:#2a3d57}
+#m-lec{margin:18px 0 0;padding-top:14px;border-top:1px solid #dbe6f4;font:italic 500 23px/1.25 "Cormorant Garamond",Georgia,serif;color:var(--blue)}
+.m-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px}
+.m-nav button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9db8da;background:#fff;color:var(--navy);font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.m-nav button:hover{border-color:var(--navy)}
+#m-pos{font-size:14px;color:#3a5375;white-space:nowrap}
+@media(max-width:600px){.modal{place-items:end center;padding:0}.sheet{border-radius:22px 22px 0 0;max-height:90svh;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}.m-nav button{padding:0 12px}}
+.pie{background:var(--deep);color:var(--soft);font-size:15px;padding-block:32px}
+.pie .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.pie p{margin:0;max-width:60ch}
+.pie strong{color:var(--ink);font-weight:600}
+@media(min-width:900px){.hero{min-height:min(100svh,860px);display:grid;align-items:center}}
+@media(max-width:760px){
+.wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"hola" "medal" "text"}
+.hola{margin-bottom:8px}
+.coin{width:min(66vw,280px)}
+.medal{padding-bottom:22px;margin-bottom:10px}
+blockquote{font-size:clamp(25px,6.8vw,31px);min-height:0}
+blockquote.long{font-size:clamp(22px,5.8vw,26px)}
+.acts{margin-top:24px}
+.btn{flex:1 1 auto}
+.wrap2,.phead,.hhead{grid-template-columns:minmax(0,1fr)}
+.hhead h2{margin-bottom:12px}
+.phead h2{margin-bottom:12px}
+.estrofas{grid-template-columns:minmax(0,1fr);gap:26px}
+.estrofa{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){.coin.flip svg{animation:none}}
+</style>
+</head>
+<body>
+<main class="band hero">
+  <div class="wrap">
+    <p class="hola" id="hola">Una frase para hoy</p>
+    <div class="medal">
+      <button class="coin" id="coin" type="button" aria-label="Lanzar la moneda para ver otra frase">
+        <svg viewBox="0 0 300 300" aria-hidden="true">
+          <defs>
+            <radialGradient id="face" cx="36%" cy="30%" r="80%">
+              <stop offset="0" stop-color="#3f7fcc"/>
+              <stop offset=".55" stop-color="#1a4f91"/>
+              <stop offset="1" stop-color="#0b2b55"/>
+            </radialGradient>
+            <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#cfe3ff"/>
+              <stop offset=".5" stop-color="#5d8fcf"/>
+              <stop offset="1" stop-color="#0d2a50"/>
+            </linearGradient>
+            <path id="arc" d=""/>
+          </defs>
+          <circle cx="150" cy="150" r="146" fill="url(#rim)"/>
+          <circle cx="150" cy="150" r="136" fill="url(#face)"/>
+          <circle cx="150" cy="150" r="129" fill="none" stroke="#cfe3ff" stroke-opacity=".35" stroke-width="1.2"/>
+          <path d="M40 98 A118 118 0 0 1 98 40" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+          <g id="laurel"></g>
+          <g font-family="Cinzel,Georgia,serif" text-anchor="middle">
+            <text font-size="13" font-weight="500" letter-spacing="2.4" fill="#072448" fill-opacity=".7" transform="translate(0 1.2)"><textPath href="#arc" startOffset="50%">LO QUE DEPENDE DE TI</textPath></text>
+            <text font-size="13" font-weight="500" letter-spacing="2.4" fill="#e6f0ff"><textPath href="#arc" startOffset="50%">LO QUE DEPENDE DE TI</textPath></text>
+            <text id="num2" x="150" y="172" font-size="62" font-weight="700" fill="#072448" fill-opacity=".7" transform="translate(0 2)">I</text>
+            <text id="num" x="150" y="172" font-size="62" font-weight="700" fill="#eef5ff">I</text>
+            <line x1="122" y1="192" x2="178" y2="192" stroke="#cfe3ff" stroke-opacity=".5"/>
+            <text x="150" y="212" font-size="12" letter-spacing="3" fill="#cfe3ff" fill-opacity=".85">MMXXVI</text>
+          </g>
+        </svg>
+      </button>
+      <div class="shadow"></div>
+    </div>
+    <div class="text">
+      <blockquote id="q">Lo que se interpone en el camino se convierte en el camino.</blockquote>
+      <p class="who"><span id="a">Marco Aurelio</span><span id="s">Meditaciones, V.20</span></p>
+      <div class="acts">
+        <button id="otra" class="btn main" type="button">Otra frase</button>
+        <button id="copiar" class="btn" type="button">Copiar</button>
+        <span id="estado" aria-live="polite"></span>
+      </div>
+      <div class="saltos">
+        <button type="button" data-ir="poema">El poema de Kipling</button>
+        <button type="button" data-ir="historias">Once historias</button>
+        <button type="button" data-ir="carta">Mi carta</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+<section class="band poema" id="poema" aria-labelledby="si">
+  <div class="phead">
+    <h2 id="si">Si…</h2>
+    <p><b>Rudyard Kipling, 1910.</b> Kipling lo escribió como el consejo de un padre a su hijo. Aquí va completo, en traducción libre, con el último verso adaptado para que le hable a todo el equipo.</p>
+  </div>
+  <div class="estrofas">
+    <p class="estrofa">
+      <span>Si puedes mantener la cabeza en su lugar cuando a tu alrededor</span>
+      <span>todos la pierden y te culpan a ti;</span>
+      <span>si puedes confiar en ti cuando todos dudan de ti,</span>
+      <span>pero también entiendes que duden;</span>
+      <span>si puedes esperar sin cansarte de esperar,</span>
+      <span>o, si mienten sobre ti, no caer en la mentira,</span>
+      <span>o, si te odian, no dejarte llevar por el odio,</span>
+      <span>y aun así no aparentar ser demasiado bueno ni hablar como un sabio;</span>
+    </p>
+    <p class="estrofa">
+      <span>Si puedes soñar sin que tus sueños te dominen;</span>
+      <span>si puedes pensar sin hacer de tus pensamientos tu único fin;</span>
+      <span class="hl">si puedes encontrarte con el Triunfo y el Desastre</span>
+      <span class="hl">y tratar a esos dos impostores de la misma manera;</span>
+      <span>si soportas oír la verdad que dijiste</span>
+      <span>torcida por pillos para tenderles una trampa a los tontos,</span>
+      <span>o ver destruido aquello a lo que entregaste tu vida</span>
+      <span>y agacharte a reconstruirlo con herramientas gastadas;</span>
+    </p>
+    <p class="estrofa">
+      <span class="hl">Si puedes juntar en un montón todo lo que has ganado</span>
+      <span class="hl">y jugártelo entero a un solo cara o sello,</span>
+      <span>y perder, y volver a empezar desde el principio</span>
+      <span>sin decir nunca una palabra sobre lo perdido;</span>
+      <span>si puedes obligar a tu corazón, tus nervios y tus músculos</span>
+      <span>a seguir sirviéndote mucho después de agotados,</span>
+      <span>y así resistir cuando ya no queda nada en ti</span>
+      <span>salvo la Voluntad que les dice: «¡Resistan!»;</span>
+    </p>
+    <p class="estrofa">
+      <span>Si puedes hablarle a la multitud y conservar tu virtud,</span>
+      <span>o caminar con reyes sin perder el trato sencillo;</span>
+      <span>si ni enemigos ni amigos queridos pueden herirte;</span>
+      <span>si todos cuentan para ti, pero ninguno demasiado;</span>
+      <span class="hl">si puedes llenar el minuto implacable</span>
+      <span class="hl">con sesenta segundos de camino recorrido,</span>
+      <span class="hl">tuya es la Tierra y todo lo que hay en ella,</span>
+      <span class="hl">y, lo que es más, ¡serás una gran persona!</span>
+    </p>
+  </div>
+  <details class="orig">
+    <summary>Leer el original en inglés</summary>
+    <div class="estrofas" lang="en">
+      <p class="estrofa">
+        <span>If you can keep your head when all about you</span>
+        <span>Are losing theirs and blaming it on you,</span>
+        <span>If you can trust yourself when all men doubt you,</span>
+        <span>But make allowance for their doubting too;</span>
+        <span>If you can wait and not be tired by waiting,</span>
+        <span>Or being lied about, don't deal in lies,</span>
+        <span>Or being hated, don't give way to hating,</span>
+        <span>And yet don't look too good, nor talk too wise:</span>
+      </p>
+      <p class="estrofa">
+        <span>If you can dream—and not make dreams your master;</span>
+        <span>If you can think—and not make thoughts your aim;</span>
+        <span>If you can meet with Triumph and Disaster</span>
+        <span>And treat those two impostors just the same;</span>
+        <span>If you can bear to hear the truth you've spoken</span>
+        <span>Twisted by knaves to make a trap for fools,</span>
+        <span>Or watch the things you gave your life to, broken,</span>
+        <span>And stoop and build 'em up with worn-out tools:</span>
+      </p>
+      <p class="estrofa">
+        <span>If you can make one heap of all your winnings</span>
+        <span>And risk it on one turn of pitch-and-toss,</span>
+        <span>And lose, and start again at your beginnings</span>
+        <span>And never breathe a word about your loss;</span>
+        <span>If you can force your heart and nerve and sinew</span>
+        <span>To serve your turn long after they are gone,</span>
+        <span>And so hold on when there is nothing in you</span>
+        <span>Except the Will which says to them: 'Hold on!'</span>
+      </p>
+      <p class="estrofa">
+        <span>If you can talk with crowds and keep your virtue,</span>
+        <span>Or walk with Kings—nor lose the common touch,</span>
+        <span>If neither foes nor loving friends can hurt you,</span>
+        <span>If all men count with you, but none too much;</span>
+        <span>If you can fill the unforgiving minute</span>
+        <span>With sixty seconds' worth of distance run,</span>
+        <span>Yours is the Earth and everything that's in it,</span>
+        <span>And—which is more—you'll be a Man, my son!</span>
+      </p>
+    </div>
+  </details>
+</section>
+
+<section class="band historias" id="historias" aria-labelledby="h-hist">
+  <div class="hhead">
+    <h2 id="h-hist">Once historias para inspirarse</h2>
+    <p>Personas que se encontraron con el Triunfo y el Desastre, como dice Kipling, y siguieron adelante. Toca a cada una para leer su historia.</p>
+  </div>
+  <ul class="tiles">
+    <li><button type="button" class="tile" data-i="0">
+      <span class="med" aria-hidden="true">AM</span>
+      <span class="t-cat">Liderazgo</span>
+      <span class="t-nom">Alejandro Magno</span>
+      <span class="t-obs">Una ciudad en una isla que nadie podía tomar</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="1">
+      <span class="med" aria-hidden="true">GK</span>
+      <span class="t-cat">Liderazgo</span>
+      <span class="t-nom">Gengis Kan</span>
+      <span class="t-obs">Abandonado por su clan cuando era niño</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="2">
+      <span class="med" aria-hidden="true">LB</span>
+      <span class="t-cat">Música</span>
+      <span class="t-nom">Ludwig van Beethoven</span>
+      <span class="t-obs">Un compositor que se estaba quedando sordo</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="3">
+      <span class="med" aria-hidden="true">JR</span>
+      <span class="t-cat">Negocios</span>
+      <span class="t-nom">John D. Rockefeller</span>
+      <span class="t-obs">Seis semanas buscando su primer trabajo</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="4">
+      <span class="med" aria-hidden="true">GM</span>
+      <span class="t-cat">Literatura</span>
+      <span class="t-nom">Gabriela Mistral</span>
+      <span class="t-obs">La rechazaron en la Escuela Normal</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="5">
+      <span class="med" aria-hidden="true">FK</span>
+      <span class="t-cat">Arte</span>
+      <span class="t-nom">Frida Kahlo</span>
+      <span class="t-obs">Un accidente la dejó meses en cama</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="6">
+      <span class="med" aria-hidden="true">GW</span>
+      <span class="t-cat">Finanzas</span>
+      <span class="t-nom">Geraldine Weiss</span>
+      <span class="t-obs">Le ofrecían puestos de secretaria, no de analista</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="7">
+      <span class="med" aria-hidden="true">MS</span>
+      <span class="t-cat">Finanzas</span>
+      <span class="t-nom">Muriel Siebert</span>
+      <span class="t-obs">Nueve hombres se negaron a respaldarla</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="8">
+      <span class="med" aria-hidden="true">MA</span>
+      <span class="t-cat">Deporte</span>
+      <span class="t-nom">Muhammad Ali</span>
+      <span class="t-obs">Le quitaron el título en su mejor momento</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="9">
+      <span class="med" aria-hidden="true">JKR</span>
+      <span class="t-cat">Literatura</span>
+      <span class="t-nom">J. K. Rowling</span>
+      <span class="t-obs">Doce editoriales rechazaron su primer libro</span>
+    </button></li>
+    <li><button type="button" class="tile" data-i="10">
+      <span class="med" aria-hidden="true">ND</span>
+      <span class="t-cat">Deporte</span>
+      <span class="t-nom">Novak Djokovic</span>
+      <span class="t-obs">Entrenaba mientras caían bombas sobre su ciudad</span>
+    </button></li>
+  </ul>
+</section>
+
+<div id="relatos" hidden>
+  <article data-ini="AM">
+    <p class="era">Macedonia y Asia, 356–323 a. C.</p>
+    <h3>Alejandro Magno</h3>
+    <p class="obs">Una ciudad en una isla que nadie podía tomar</p>
+    <p class="txt">Llegó a rey a los 20 años, tras el asesinato de su padre y con revueltas por todos lados. En el 332 a. C. se encontró con Tiro, una ciudad amurallada en una isla, separada de la costa por casi un kilómetro de mar, y sin una flota para atacarla. Su solución fue construir un camino de piedra y madera sobre el agua. Los defensores quemaron sus torres y atacaron a los trabajadores, pero él siguió, reunió barcos y, tras siete meses, entró a la ciudad.</p>
+    <p class="lec">Si no hay camino, se construye.</p>
+  </article>
+  <article data-ini="GK">
+    <p class="era">Estepa mongola, c. 1162–1227</p>
+    <h3>Gengis Kan</h3>
+    <p class="obs">Abandonado por su clan cuando era niño</p>
+    <p class="txt">Se llamaba Temuyín. Cuando tenía unos nueve años envenenaron a su padre, y su propio clan abandonó a su madre y a sus hermanos en la estepa, donde sobrevivieron comiendo raíces y lo que lograban pescar o cazar. De joven lo capturaron y lo tuvieron con un yugo de madera al cuello, y logró escapar. En 1206, tras años uniendo a tribus rivales, fue proclamado Gengis Kan. Ascendía a su gente por mérito y lealtad, no por su origen.</p>
+    <p class="lec">Donde importaba el apellido, él premió el mérito.</p>
+  </article>
+  <article data-ini="LB">
+    <p class="era">Viena, 1770–1827</p>
+    <h3>Ludwig van Beethoven</h3>
+    <p class="obs">Un compositor que se estaba quedando sordo</p>
+    <p class="txt">Antes de cumplir 30 años empezó a perder la audición, lo peor que le puede pasar a un músico. En 1802 les escribió a sus hermanos lo duro que era y que solo la música lo sostenía. Siguió componiendo. En 1824 estrenó la Novena Sinfonía casi completamente sordo, y al terminar, una de las cantantes lo giró hacia el público para que viera los aplausos que no podía oír.</p>
+    <p class="lec">Perdió el oído, no la música.</p>
+  </article>
+  <article data-ini="JR">
+    <p class="era">Cleveland, 1839–1937</p>
+    <h3>John D. Rockefeller</h3>
+    <p class="obs">Seis semanas buscando su primer trabajo</p>
+    <p class="txt">Su padre era un estafador con una doble vida que terminó abandonando a la familia. A los 16 años, en Cleveland, pasó seis semanas recorriendo oficinas y comercios para pedir trabajo, y cuando lo rechazaban volvía a pasar por los mismos lugares. El 26 de septiembre de 1855 lo contrataron como ayudante de contabilidad. Anotaba en una libreta cada centavo que ganaba, gastaba y donaba, y celebró esa fecha como su «día del trabajo» el resto de su vida, con más ganas que su cumpleaños.</p>
+    <p class="lec">Le dijeron que no muchas veces. Siguió golpeando puertas.</p>
+  </article>
+  <article data-ini="GM">
+    <p class="era">Valle del Elqui, 1889–1957</p>
+    <h3>Gabriela Mistral</h3>
+    <p class="obs">La rechazaron en la Escuela Normal</p>
+    <p class="txt">Lucila Godoy empezó a hacer clases siendo adolescente, como ayudante en una escuela rural cerca de La Serena. Quiso formarse en la Escuela Normal de esa ciudad, pero no la aceptaron por lo que escribía en los diarios. Siguió enseñando, estudió por su cuenta y en 1910 rindió exámenes en Santiago para obtener su título de profesora. En 1945, ya como Gabriela Mistral, fue la primera persona de América Latina en ganar el Nobel de Literatura.</p>
+    <p class="lec">Un portazo no decide hasta dónde vas a llegar.</p>
+  </article>
+  <article data-ini="FK">
+    <p class="era">Ciudad de México, 1907–1954</p>
+    <h3>Frida Kahlo</h3>
+    <p class="obs">Un accidente la dejó meses en cama</p>
+    <p class="txt">A los seis años tuvo polio, y a los 18 un accidente de bus le fracturó la columna y la pelvis. Pasó meses inmovilizada. Su madre le mandó a hacer un caballete especial y le puso un espejo en el techo de la cama, y así empezó a pintar, casi siempre a sí misma. Vivió con dolor y pasó por decenas de operaciones, pero su obra es hoy una de las más reconocidas de América Latina.</p>
+    <p class="lec">Si no podía levantarse, pintaría acostada.</p>
+  </article>
+  <article data-ini="GW">
+    <p class="era">San Francisco, 1926–2022</p>
+    <h3>Geraldine Weiss</h3>
+    <p class="obs">Le ofrecían puestos de secretaria, no de analista</p>
+    <p class="txt">Se graduó en Berkeley y quería trabajar como analista de inversiones, pero las firmas le decían que una mujer no podía tener éxito en eso y le ofrecían trabajos de secretaria. En 1966, a los 40 años, cofundó su propio boletín de inversiones, <i>Investment Quality Trends</i>, y lo firmaba «G. Weiss» para que los lectores no supieran que era mujer. Recién en 1977, con años de buenos resultados, mostró su cara en televisión. Sus suscriptores estaban ganando tanto que no les importó.</p>
+    <p class="lec">Primero los resultados. Después, que supieran quién era.</p>
+  </article>
+  <article data-ini="MS">
+    <p class="era">Nueva York, 1928–2013</p>
+    <h3>Muriel Siebert</h3>
+    <p class="obs">Nueve hombres se negaron a respaldarla</p>
+    <p class="txt">Ganaba menos que los hombres que hacían su mismo trabajo, así que decidió comprar un puesto en la Bolsa de Nueva York y tener su propia firma. Necesitaba el respaldo de miembros de la Bolsa, y los primeros nueve a los que les pidió le dijeron que no. Además, la Bolsa le exigió algo que nunca le había pedido a nadie: que un banco le prestara 300.000 de los 445.000 dólares que costaba el puesto. El 28 de diciembre de 1967 entró como la primera mujer miembro. Durante diez años, como decía ella, fueron «1.365 hombres y yo».</p>
+    <p class="lec">Si no te dejan entrar, compra tu propio puesto.</p>
+  </article>
+  <article data-ini="MA">
+    <p class="era">Louisville, 1942–2016</p>
+    <h3>Muhammad Ali</h3>
+    <p class="obs">Le quitaron el título en su mejor momento</p>
+    <p class="txt">A los 12 años le robaron la bicicleta. Furioso, le dijo a un policía que le iba a pegar al ladrón, y el policía, que también entrenaba boxeadores, le propuso que primero aprendiera a pelear. A los 18 fue campeón olímpico. En 1967 se negó a ser reclutado para la guerra de Vietnam por sus creencias religiosas: le quitaron el título y pasó más de tres años sin poder pelear. La Corte Suprema anuló su condena en 1971, y en 1974 recuperó el título mundial.</p>
+    <p class="lec">Le quitaron años de carrera, no lo que creía.</p>
+  </article>
+  <article data-ini="JKR">
+    <p class="era">Edimburgo, 1965</p>
+    <h3>J. K. Rowling</h3>
+    <p class="obs">Doce editoriales rechazaron su primer libro</p>
+    <p class="txt">A comienzos de los noventa perdió a su madre, se separó y se fue a Edimburgo con su hija de meses. Siendo madre soltera y viviendo con lo mínimo, escribía en cafés mientras la niña dormía. Doce editoriales rechazaron el manuscrito de Harry Potter, hasta que Bloomsbury lo publicó en 1997. La saga terminó siendo una de las más vendidas de la historia.</p>
+    <p class="lec">Doce «no» antes del «sí» que le cambió la vida.</p>
+  </article>
+  <article data-ini="ND">
+    <p class="era">Belgrado, 1987</p>
+    <h3>Novak Djokovic</h3>
+    <p class="obs">Entrenaba mientras caían bombas sobre su ciudad</p>
+    <p class="txt">Tenía 11 años cuando, en 1999, los bombardeos de la OTAN sobre Belgrado obligaron a su familia a pasar noches en un refugio subterráneo. Siguió entrenando donde se podía, incluso en una piscina vacía. A los 12 se fue a una academia en Múnich. Llegó a ser el tenista con más títulos de Grand Slam de la historia, 24, pero el oro olímpico se le escapó durante 16 años: lo ganó recién en París 2024, a los 37.</p>
+    <p class="lec">Lo que más se le resistió, lo ganó a los 37.</p>
+  </article>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="m-nom">
+    <button type="button" class="x" id="m-x" aria-label="Cerrar">×</button>
+    <div class="m-top">
+      <span class="med" id="m-med" aria-hidden="true"></span>
+      <div>
+        <p id="m-era"></p>
+        <h3 id="m-nom"></h3>
+      </div>
+    </div>
+    <p id="m-obs"></p>
+    <p id="m-txt"></p>
+    <p id="m-lec"></p>
+    <div class="m-nav">
+      <button type="button" id="m-prev">← Anterior</button>
+      <span id="m-pos"></span>
+      <button type="button" id="m-next">Siguiente →</button>
+    </div>
+  </div>
+</div>
+
+<section class="band nota" id="carta">
+  <div class="wrap2">
+    <h2>Gracias, equipo</h2>
+    <div class="carta">
+      <p id="personal" hidden></p>
+      <p>Gracias por estos meses. Lo mejor que me llevo de esta etapa es haber compartido con personas tan comprometidas, que se exigen cada día y que toman cada desafío con ganas. Me inspiraron más de lo que se imaginan.</p>
+      <p>Este llavero es mi forma de decirles gracias. Ojalá sus frases, el poema y las historias que les dejé aquí les sirvan de inspiración cada vez que lo acerquen al celular.</p>
+      <p class="firma">Con cariño,<span>Joshua</span></p>
+    </div>
+  </div>
+</section>
+
+<footer class="band pie">
+  <div class="in">
+    <p><strong>Tu llavero tiene un chip NFC.</strong> Acércalo a la parte de atrás del celular cuando quieras otra frase.</p>
+    <p id="cuenta">Más de cien frases y consejos de Marco Aurelio, Séneca, Epicteto y otros pensadores clásicos, en traducción libre.</p>
+  </div>
+</footer>
+
+<script>
+{
+const MA="Marco Aurelio",SE="Séneca",EP="Epicteto",CO="Consejo estoico";
+const M=n=>"Meditaciones, "+n,L=n=>"Cartas a Lucilio, "+n,E=n=>"Enquiridión, "+n,D=n=>"Disertaciones, "+n,I=s=>"Inspirado en "+s;
+const F=[
+["Lo que impide la acción hace avanzar la acción. Lo que se interpone en el camino se convierte en el camino.",MA,M("V.20")],
+["Deja de discutir cómo debe ser una buena persona. Sé una.",MA,M("X.16")],
+["Al amanecer, cuando te cueste levantarte, piensa: me levanto para hacer el trabajo de un ser humano.",MA,M("V.1")],
+["El alma se tiñe del color de sus pensamientos.",MA,M("V.16")],
+["No vivas como si fueras a vivir diez mil años. Mientras vives, mientras puedes, sé bueno.",MA,M("IV.17")],
+["La mejor manera de vengarse es no parecerse a quien te hizo daño.",MA,M("VI.6")],
+["Si no es correcto, no lo hagas. Si no es verdad, no lo digas.",MA,M("XII.17")],
+["Lo que no le conviene a la colmena tampoco le conviene a la abeja.",MA,M("VI.54")],
+["Nacimos para colaborar, como los pies, las manos, los párpados, las hileras de dientes de arriba y de abajo.",MA,M("II.1")],
+["Mira hacia dentro. Dentro está la fuente del bien, y siempre puede brotar si siempre cavas.",MA,M("VII.59")],
+["Al empezar el día, dite: hoy me encontraré con gente entrometida, ingrata y arrogante. Nada de eso puede dañarme.",MA,M("II.1")],
+["No hay lugar más tranquilo ni más libre de preocupaciones al que retirarse que la propia alma.",MA,M("IV.3")],
+["El universo es cambio; la vida es lo que tus pensamientos hacen de ella.",MA,M("IV.3")],
+["Quita la opinión y desaparece el «me han hecho daño». Quita el «me han hecho daño» y desaparece el daño.",MA,M("IV.7")],
+["Si buscas tranquilidad, haz menos. Mejor aún: haz solo lo necesario.",MA,M("IV.24")],
+["En cada cosa que hagas, pregúntate: ¿esto es necesario?",MA,M("IV.24")],
+["La perfección del carácter está en vivir cada día como si fuera el último, sin agitarse, sin adormecerse y sin fingir.",MA,M("VII.69")],
+["Si algo externo te angustia, el dolor no viene de la cosa sino de tu juicio sobre ella, y ese juicio puedes cambiarlo ahora mismo.",MA,M("VIII.47")],
+["La amabilidad es invencible, si es sincera.",MA,M("XI.18")],
+["Cuánto más dañina es la ira que las cosas que la provocan.",MA,M("XI.18")],
+["Mantente sencillo, bueno, íntegro, serio, justo, afectuoso y firme en tu deber.",MA,M("VI.30")],
+["No dejes que el futuro te perturbe. Llegarás a él, si te toca, con la misma razón que hoy usas para el presente.",MA,M("VII.8")],
+["No te agobies pensando en toda tu vida. Ante cada cosa presente, pregúntate: ¿qué hay aquí que sea insoportable?",MA,M("VIII.36")],
+["Cada uno vive solo este instante. Lo demás ya se vivió o es incierto.",MA,M("III.10")],
+["No esperes la república perfecta. Conténtate con que las cosas avancen un poco, y piensa que eso no es poca cosa.",MA,M("IX.29")],
+["Hiciste un bien y otro lo recibió. ¿Para qué buscas además la fama o la recompensa?",MA,M("VII.73")],
+["Sé como el promontorio contra el que rompen las olas: se mantiene firme y a su alrededor se calma el agua.",MA,M("IV.49")],
+["No digas «qué mala suerte que me pasó esto», sino «qué suerte que, aunque me pasó esto, sigo en pie».",MA,M("IV.49")],
+["Todos nos queremos más que a nadie, pero valoramos más lo que otros piensan de nosotros que lo que pensamos nosotros mismos.",MA,M("XII.4")],
+["Las personas existen las unas para las otras: enséñales o tenles paciencia.",MA,M("VIII.59")],
+["No te desanimes si no siempre logras actuar bien. Cuando falles, vuelve a empezar.",MA,M("V.9")],
+["Haz cada cosa como si fuera la última de tu vida.",MA,M("II.5")],
+["No gastes lo que te queda de vida pensando en lo que hacen los demás, salvo que sea por el bien común.",MA,M("III.4")],
+["Cuánto tiempo gana quien no mira lo que dice, hace o piensa el vecino, sino solo lo que hace él mismo.",MA,M("IV.18")],
+["Muy poco se necesita para vivir feliz; todo está dentro de ti, en tu manera de pensar.",MA,M("VII.67")],
+["Si alguien me demuestra que pienso o actúo mal, cambiaré con gusto: busco la verdad, y la verdad nunca dañó a nadie.",MA,M("VI.21")],
+["Cambiar de opinión y seguir a quien te corrige también es ser libre.",MA,M("VIII.16")],
+["Podrías irte de la vida ahora mismo: que eso guíe lo que haces, dices y piensas.",MA,M("II.11")],
+["Perder no es otra cosa que cambiar, y el cambio es lo que más le gusta a la naturaleza.",MA,M("IX.35")],
+["Nadie pierde otra vida que la que está viviendo ahora.",MA,M("II.14")],
+["No te avergüences de que te ayuden. Tu tarea es cumplir tu parte, como un soldado en el asalto a una muralla.",MA,M("VII.7")],
+["Nunca consideres útil algo que te obligue a romper tu palabra o a perder el respeto por ti mismo.",MA,M("III.7")],
+["Acepta lo que te toca y quiere de verdad a las personas con las que te ha tocado vivir.",MA,M("VI.39")],
+["Diga o haga cada uno lo que quiera, yo debo ser bueno, como la esmeralda que, pase lo que pase, conserva su color.",MA,M("VII.15")],
+["Te queda poco tiempo. Vive como en una montaña.",MA,M("X.15")],
+["Piensa que tu vida ya se cumplió y que lo que queda es un extra. Vívelo como corresponde.",MA,M("VII.56")],
+["Qué ridículo y qué extraño es sorprenderse de cualquier cosa que pase en la vida.",MA,M("XII.13")],
+["Hoy salí de la angustia. Mejor dicho, la eché, porque no estaba afuera sino dentro de mí, en mis juicios.",MA,M("IX.13")],
+["El arte de vivir se parece más a la lucha que a la danza.",MA,M("VII.61")],
+["Cuando quieras alegrarte, piensa en las virtudes de quienes te rodean: la energía de uno, la sencillez de otro, la generosidad de un tercero.",MA,M("VI.48")],
+["A nadie le pasa nada que no sea capaz de soportar.",MA,M("V.18")],
+["Sufrimos más a menudo en la imaginación que en la realidad.",SE,L(13)],
+["Mientras enseñamos, aprendemos.",SE,L(7)],
+["No es que tengamos poco tiempo, es que perdemos mucho.",SE,"Sobre la brevedad de la vida, 1"],
+["Si uno no sabe a qué puerto se dirige, ningún viento le es favorable.",SE,L(71)],
+["Mientras se posterga, la vida pasa.",SE,L(1)],
+["Reclama tu derecho sobre ti mismo y guarda el tiempo que hasta ahora te quitaban o se te escapaba.",SE,L(1)],
+["Nada alegra tanto al alma como una amistad fiel y cercana.",SE,"Sobre la tranquilidad del alma, 7"],
+["Como una obra de teatro, así es la vida: no importa cuánto dura, sino qué tan bien se actúa.",SE,L(77)],
+["No es pobre quien tiene poco, sino quien desea más.",SE,L(2)],
+["Estar en todas partes es no estar en ninguna.",SE,L(2)],
+["Piensa largo rato si alguien debe ser tu amigo; pero una vez decidido, recíbelo de todo corazón.",SE,L(3)],
+["Me alegra aprender algo para poder enseñarlo.",SE,L(6)],
+["El camino de los consejos es largo; el del ejemplo, corto y eficaz.",SE,L(6)],
+["Si quieres ser amado, ama.",SE,L("9, citando a Hecatón")],
+["Cada día debe ordenarse como si cerrara la fila y completara la vida.",SE,L(12)],
+["Si vives según la naturaleza, nunca serás pobre; si vives según la opinión, nunca serás rico.",SE,L(16)],
+["La verdadera alegría es una cosa seria.",SE,L(23)],
+["Necesitas cambiar de alma, no de cielo.",SE,L(28)],
+["No importa cuántos libros tengas, sino lo buenos que sean.",SE,L(45)],
+["La verdadera calma no depende del silencio de afuera, sino del orden de adentro.",SE,L(56)],
+["Hay que seguir aprendiendo mientras ignoremos algo; es decir, mientras vivamos.",SE,L(76)],
+["Imitemos a las abejas: tomemos de muchas lecturas y hagamos con ellas algo propio.",SE,L(84)],
+["Sufre más de lo necesario quien sufre antes de que sea necesario.",SE,L(98)],
+["Cuenta cada día como una vida aparte.",SE,L(101)],
+["No es que no nos atrevamos porque las cosas son difíciles; son difíciles porque no nos atrevemos.",SE,L(104)],
+["El destino guía a quien lo acepta y arrastra a quien se resiste.",SE,L("107, traduciendo a Cleantes")],
+["La demora es el mejor remedio para la ira.",SE,"Sobre la ira"],
+["Nadie me parece más desdichado que quien nunca ha tenido una adversidad.",SE,"Sobre la providencia, 3"],
+["El fuego prueba al oro; la adversidad, a las personas fuertes.",SE,"Sobre la providencia, 5"],
+["Lo que más estorba la vida es la espera: depende del mañana y pierde el hoy.",SE,"Sobre la brevedad de la vida, 9"],
+["Aprender a vivir lleva toda la vida.",SE,"Sobre la brevedad de la vida, 7"],
+["Hay que darle descanso a la mente: descansada, se levanta mejor y más aguda.",SE,"Sobre la tranquilidad del alma, 17"],
+["Lo que la razón no logra, muchas veces lo logra el tiempo.",SE,"Agamenón"],
+["Quien recibe un favor con gratitud ya pagó la primera cuota de su deuda.",SE,"Sobre los beneficios, II.22"],
+["Da como te gustaría recibir.",SE,"Sobre los beneficios, II.1"],
+["El más ingrato de todos es el que olvida.",SE,"Sobre los beneficios, III.1"],
+["No nos perturban las cosas, sino las opiniones que tenemos sobre ellas.",EP,E(5)],
+["De las cosas, unas dependen de nosotros y otras no.",EP,E(1)],
+["No pidas que las cosas pasen como tú quieres. Quiere que pasen como pasan, y te irá bien.",EP,E(8)],
+["Primero dite a ti mismo qué quieres ser. Después haz lo que tengas que hacer.",EP,D("III.23")],
+["Nada grande nace de golpe, ni siquiera un racimo de uvas o un higo.",EP,D("I.15")],
+["Es imposible que alguien aprenda lo que cree que ya sabe.",EP,D("II.17")],
+["Guarda silencio la mayor parte del tiempo, o di solo lo necesario, y en pocas palabras.",EP,E(33)],
+["Si te cuentan que alguien habla mal de ti, no te defiendas. Responde: «No conocía mis otros defectos; si no, habría hablado de esos también».",EP,E(33)],
+["Culpar a otros de lo que te pasa es de quien no ha aprendido; culparte a ti, de quien empieza; no culpar a nadie, de quien ya aprendió.",EP,E(5)],
+["Señal de progreso: no culpa a nadie, no se queja de nadie, no presume de nada.",EP,E(48)],
+["Si quieres progresar, acepta que te consideren ingenuo en las cosas externas.",EP,E(13)],
+["Nunca digas de nada «lo perdí». Di «lo devolví».",EP,E(11)],
+["No te ofende quien te insulta, sino tu juicio de que eso es ofensivo.",EP,E(20)],
+["No expliques tus principios: vívelos.",EP,E(46)],
+["Las ovejas no le muestran al pastor cuánto pasto comieron: lo digieren y dan lana y leche.",EP,E(46)],
+["¿Hasta cuándo vas a esperar para exigirte lo mejor?",EP,E(51)],
+["Eres actor en una obra. Te toca representar bien tu papel; elegirlo le corresponde a otro.",EP,E(17)],
+["Todo tiene dos asas: por una se puede cargar y por la otra no.",EP,E(43)],
+["Antes de emprender algo, mira lo que viene antes y lo que viene después. Luego actúa.",EP,E(29)],
+["«Tengo más plata que tú, luego soy mejor que tú» es un mal razonamiento. «Tengo más plata, luego mi patrimonio es mayor», ese sí funciona.",EP,E(44)],
+["Piensa a qué precio vendes tu voluntad. Si no es por otra razón, al menos no la vendas barata.",EP,D("I.2")],
+["Las dificultades muestran quiénes son las personas.",EP,D("I.24")],
+["Las cosas en sí son indiferentes; lo que importa es el uso que hacemos de ellas.",EP,D("II.5")],
+["Todo hábito crece con su práctica: se aprende a caminar caminando y a correr corriendo.",EP,D("II.18")],
+["Si quieres escribir bien, escribe; si quieres leer bien, lee.",EP,D("II.18")],
+["La libertad no se consigue satisfaciendo deseos, sino quitándolos.",EP,D("IV.1")],
+["Nadie es libre si no es dueño de sí mismo.",EP,"Fragmentos"],
+["Tenemos dos orejas y una sola boca para escuchar más y hablar menos.","Zenón de Citio","Según Diógenes Laercio, VII.23"],
+["Un amigo es otro yo.","Zenón de Citio","Según Diógenes Laercio, VII.23"],
+["El bienestar se alcanza poco a poco, y aun así no es poca cosa.","Zenón de Citio","Según Diógenes Laercio, VII.26"],
+["Si haces algo bueno con esfuerzo, el esfuerzo pasa y el bien queda. Si haces algo vergonzoso con placer, el placer pasa y la vergüenza queda.","Musonio Rufo","Citado por Aulo Gelio, XVI.1"],
+["No pienses tanto en lo que te falta como en lo que tienes. Elige lo mejor de lo tuyo y piensa cuánto lo buscarías si no lo tuvieras.",MA,M("VII.27")],
+["Hasta las grietas del pan al hornearse, los higos maduros que se abren y las espigas que se inclinan tienen su encanto.",MA,M("III.2")],
+["Todo lo que traen tus estaciones es fruto para mí, naturaleza.",MA,M("IV.23")],
+["La alegría del ser humano está en hacer lo propio del ser humano.",MA,M("VIII.26")],
+["Encuentra tu gusto y tu descanso en una sola cosa: pasar de una buena acción por los demás a la siguiente.",MA,M("VI.7")],
+["Ante todo, aprende a alegrarte.",SE,L(23)],
+["Todo lo demás es ajeno; solo el tiempo es nuestro.",SE,L(1)],
+["Todo lo que está por venir es incierto: vive ahora.",SE,"Sobre la brevedad de la vida, 9"],
+["Abracemos la vejez y amémosla: está llena de placer si sabes disfrutarla.",SE,L(12)],
+["Las frutas son más ricas cuando se está terminando la temporada.",SE,L(12)],
+["Hay que salir a caminar al aire libre: el cielo abierto le da fuerza a la mente.",SE,"Sobre la tranquilidad del alma, 17"],
+["Un viaje, un cambio de paisaje o una buena comida con amigos le devuelven el vigor a la mente.",SE,"Sobre la tranquilidad del alma, 17"],
+["Si quieres vivir para ti, tienes que vivir para el otro.",SE,L(48)],
+["Antes de fijarte en qué vas a comer y beber, fíjate con quién vas a comer y beber.",SE,L("19, citando a Epicuro")],
+["La pobreza alegre es algo honroso.",SE,L("2, citando a Epicuro")],
+["A quien no le basta lo que tiene, no le bastará ni siendo dueño del mundo.",SE,L("9, citando a Epicuro")],
+["Nadie vive tranquilo si piensa demasiado en alargar su vida.",SE,L(4)],
+["Quien hace algo con gusto no lo hace a la fuerza.",SE,L(61)],
+["Mientras estemos entre los seres humanos, cultivemos la humanidad.",SE,"Sobre la ira, III.43"],
+["Compórtate en la vida como en un banquete: cuando un plato llegue a ti, sírvete con moderación; si pasa de largo, no lo detengas.",EP,E(15)],
+["Sabio es quien no se lamenta por lo que no tiene y se alegra por lo que tiene.",EP,"Fragmentos"],
+["De todo lo que la sabiduría nos da para vivir felices, lo más grande es la amistad.","Epicuro","Máximas capitales, 27"],
+["Nunca es demasiado temprano ni demasiado tarde para cuidar la salud del alma.","Epicuro","Carta a Meneceo"],
+["Aprovecha el día y confía lo menos posible en el mañana.","Horacio","Odas, I.11"],
+["Sal a caminar al aire libre, sin el celular. Séneca decía que la mente se fortalece bajo el cielo abierto.",CO,I("Séneca, Sobre la tranquilidad del alma, 17")],
+["Elige algo que ya tienes y disfrútalo como si lo acabaras de conseguir.",CO,I("Marco Aurelio, Meditaciones, VII.27")],
+["Esta semana, comparte una comida sin apuro con alguien que te importe. Importa más con quién que qué.",CO,I("Séneca, Cartas a Lucilio, 19")],
+["Antes de dormir, repasa tu día: qué hiciste bien, en qué fallaste y qué harías distinto mañana.",CO,I("Séneca, Sobre la ira, III.36")],
+["Antes de una reunión difícil, imagina lo que podría salir mal. No para angustiarte, sino para que nada te tome por sorpresa.",CO,I("Séneca, Cartas a Lucilio, 91")],
+["Cuando un problema te parezca enorme, míralo desde muy arriba: la oficina, Santiago, el planeta. Después vuelve a mirarlo.",CO,I("Marco Aurelio, Meditaciones, IX.30")],
+["Haz dos columnas: lo que depende de ti y lo que no. Dedica tu energía solo a la primera.",CO,I("Epicteto, Enquiridión, 1")],
+["De vez en cuando, vive unos días con lo mínimo y pregúntate: ¿esto era lo que tanto temía?",CO,I("Séneca, Cartas a Lucilio, 18")],
+["Escribe a quién le debes algo de lo que eres y qué aprendiste de cada uno. Marco Aurelio empezó su libro así.",CO,I("Marco Aurelio, Meditaciones, libro I")],
+["Si un correo te hace enojar, no respondas todavía. Vuelve a leerlo en una hora.",CO,I("Séneca, Sobre la ira")],
+["Escribe para ti. Marco Aurelio nunca pensó publicar sus notas; las tituló «Para sí mismo».",CO,I("Marco Aurelio, Meditaciones")],
+["Imagina círculos: tú, tu familia, tu equipo, tu ciudad. Intenta acercar cada círculo un poco al centro.",CO,I("Hierocles, citado por Estobeo")],
+["Elige a alguien a quien admires y pregúntate qué haría en tu lugar. Actúa como si te estuviera mirando.",CO,I("Séneca, Cartas a Lucilio, 11")],
+["Planifica con una reserva: «lo haré, si nada lo impide». Así un cambio de planes no te descoloca.",CO,I("Séneca, Sobre la tranquilidad del alma, 13")],
+["Antes de reaccionar ante una impresión fuerte, dile: espera un poco, déjame ver quién eres y de dónde vienes.",CO,I("Epicteto, Disertaciones, II.18")],
+["Ante cada dificultad, pregúntate qué capacidad tienes para enfrentarla: ante el cansancio, resistencia; ante el insulto, paciencia.",CO,I("Epicteto, Enquiridión, 10")],
+["Cuando algo te guste mucho, recuerda qué es en realidad. Si es una taza, di: quiero una taza. Si se rompe, no te alterarás.",CO,I("Epicteto, Enquiridión, 3")],
+["Practica la incomodidad: una caminata larga, una comida simple, un día sin quejarte. Así lo difícil asusta menos.",CO,I("Musonio Rufo, Disertaciones, 6")],
+["Cuando te elogien, no te infles. Cuando te critiquen, revisa con calma si tienen razón.",CO,I("Epicteto, Enquiridión, 48")],
+["Haz primero lo que importa. El tiempo es lo único verdaderamente tuyo.",CO,I("Séneca, Cartas a Lucilio, 1")]
+];
+/* Nombres con tilde y notas personales, por el #nombre del link de cada llavero. Ej: jose:"José" */
+const nombres={};
+const notas={};
+
+const $=id=>document.getElementById(id);
+const C=150,rad=d=>d*Math.PI/180;
+const pt=(r,d)=>[C+r*Math.sin(rad(d)),C-r*Math.cos(rad(d))];
+const f=n=>n.toFixed(1);
+
+const [x1,y1]=pt(113,-68),[x2,y2]=pt(113,68);
+$('arc').setAttribute('d',`M${f(x1)} ${f(y1)} A113 113 0 0 1 ${f(x2)} ${f(y2)}`);
+
+let g='';
+for(const side of [1,-1]){
+  const [sx,sy]=pt(103,172*side),[ex,ey]=pt(103,80*side);
+  g+=`<path d="M${f(sx)} ${f(sy)} A103 103 0 0 ${side>0?0:1} ${f(ex)} ${f(ey)}" fill="none" stroke="#cfe3ff" stroke-opacity=".7" stroke-width="1.6"/>`;
+  for(let i=0;i<12;i++){
+    const d=(172-i*8)*side;
+    for(const [r,tilt] of [[95,32],[111,-32]]){
+      const [cx,cy]=pt(r,d);
+      const rot=d+90+tilt*side;
+      const s=1-i*0.025;
+      g+=`<ellipse cx="${f(cx)}" cy="${f(cy)}" rx="${f(3.8*s)}" ry="${f(10*s)}" transform="rotate(${f(rot)} ${f(cx)} ${f(cy)})" fill="#dbe9ff" fill-opacity="${i%2?'.78':'.92'}"/>`;
+    }
+  }
+}
+$('laurel').innerHTML=g;
+
+const roman=n=>{let r='';for(const [v,s] of [[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']])while(n>=v){r+=s;n-=v}return r};
+const sizes=[62,62,62,54,46,38,32,28,25,23];
+
+const KEY='frases-estoicas-v3';
+let deck=[],pos=0;
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Array.isArray(s.deck)&&s.deck.length===F.length){deck=s.deck;pos=s.pos|0}}catch(e){}
+const shuffle=()=>{deck=F.map((_,i)=>i);for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}pos=0};
+if(!deck.length)shuffle();
+
+let cur=0;
+const show=i=>{
+  cur=i;const [q,a,s]=F[i];
+  const qe=$('q');qe.textContent=q;qe.classList.toggle('long',q.length>105);
+  $('a').textContent=a;$('s').textContent=s;
+  const r=roman(i+1),size=sizes[Math.min(r.length,sizes.length-1)];
+  for(const id of ['num','num2']){$(id).textContent=r;$(id).setAttribute('font-size',size)}
+  $('estado').textContent='';
+};
+const next=()=>{
+  if(pos>=deck.length){const last=deck[deck.length-1];shuffle();if(deck[0]===last)deck.push(deck.shift())}
+  const i=deck[pos++];
+  try{localStorage.setItem(KEY,JSON.stringify({deck,pos}))}catch(e){}
+  return i;
+};
+
+const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const coin=$('coin');
+let busy=false;
+const otra=()=>{
+  if(busy)return;
+  const i=next();
+  if(reduce){show(i);return}
+  busy=true;coin.classList.remove('flip');void coin.offsetWidth;coin.classList.add('flip');
+  setTimeout(()=>show(i),300);
+  setTimeout(()=>{coin.classList.remove('flip');busy=false},760);
+};
+coin.addEventListener('click',otra);
+$('otra').addEventListener('click',otra);
+
+$('copiar').addEventListener('click',async()=>{
+  const [q,a,s]=F[cur];
+  const txt=a===CO?`${q} (${s})`:`«${q}» (${a}, ${s})`;
+  try{await navigator.clipboard.writeText(txt);$('estado').textContent='Frase copiada'}
+  catch(e){$('estado').textContent='No se pudo copiar en este navegador'}
+});
+
+const saludo=()=>{
+  const raw=(location.hash||'').slice(1).toLowerCase();
+  const slug=/^[a-z0-9-]{1,40}$/.test(raw)?raw:'';
+  const first=slug.split('-')[0];
+  const nombre=nombres[slug]||nombres[first]||(first&&!/^\d+$/.test(first)?first[0].toUpperCase()+first.slice(1):'');
+  $('hola').textContent=nombre?`Hola, ${nombre}. Esta es tu frase de hoy.`:'Una frase para hoy';
+  const nota=notas[slug]||notas[first]||'';
+  const p=$('personal');p.textContent=nota;p.hidden=!nota;
+};
+window.addEventListener('hashchange',saludo);
+
+const consejos=F.filter(x=>x[1]===CO).length;
+$('cuenta').textContent=`${F.length-consejos} frases y ${consejos} consejos de Marco Aurelio, Séneca, Epicteto y otros pensadores clásicos, en traducción libre.`;
+
+for(const b of document.querySelectorAll('[data-ir]'))b.addEventListener('click',()=>{const t=$(b.dataset.ir);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
+
+const rel=[...document.querySelectorAll('#relatos article')];
+const modal=$('modal');
+let mi=0,origen=null;
+const llenar=i=>{
+  mi=(i+rel.length)%rel.length;
+  const a=rel[mi],q=sel=>a.querySelector(sel);
+  $('m-med').textContent=a.dataset.ini;
+  $('m-era').textContent=q('.era').textContent;
+  $('m-nom').textContent=q('h3').textContent;
+  $('m-obs').textContent=q('.obs').textContent;
+  $('m-txt').replaceChildren(...q('.txt').cloneNode(true).childNodes);
+  $('m-lec').textContent=q('.lec').textContent;
+  $('m-pos').textContent=`${mi+1} de ${rel.length}`;
+  $('sheet').scrollTop=0;
+};
+const abrir=(i,btn)=>{origen=btn||null;llenar(i);modal.hidden=false;document.documentElement.style.overflow='hidden';$('m-x').focus()};
+const cerrar=()=>{modal.hidden=true;document.documentElement.style.overflow='';if(origen)origen.focus()};
+for(const t of document.querySelectorAll('.tile'))t.addEventListener('click',()=>abrir(+t.dataset.i,t));
+$('m-x').addEventListener('click',cerrar);
+$('m-prev').addEventListener('click',()=>llenar(mi-1));
+$('m-next').addEventListener('click',()=>llenar(mi+1));
+modal.addEventListener('click',ev=>{if(ev.target===modal)cerrar()});
+document.addEventListener('keydown',ev=>{
+  if(modal.hidden)return;
+  if(ev.key==='Escape'){cerrar();return}
+  if(ev.key==='ArrowRight')llenar(mi+1);
+  if(ev.key==='ArrowLeft')llenar(mi-1);
+  if(ev.key==='Tab'){
+    const f=[...modal.querySelectorAll('button')];
+    if(ev.shiftKey&&document.activeElement===f[0]){ev.preventDefault();f[f.length-1].focus()}
+    else if(!ev.shiftKey&&document.activeElement===f[f.length-1]){ev.preventDefault();f[0].focus()}
+  }
+});
+
+saludo();
+show(next());
+}
+</script>
+</body>
+</html>
